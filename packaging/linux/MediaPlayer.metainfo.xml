@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace the id with a reverse-DNS name you own (e.g. io.github.<user>.MediaPlayer) before publishing
+     to Flathub/AppStream catalogues, and rename this file and the .desktop file to match. -->
+<component type="desktop-application">
+  <id>MediaPlayer</id>
+  <name>MediaPlayer</name>
+  <summary>Leitor de vídeo e áudio</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>Leitor de vídeo e áudio com playlist, legendas, retoma de posição, velocidade de reprodução
+       e um visualizador em círculo ondulado para música.</p>
+  </description>
+  <launchable type="desktop-id">MediaPlayer.desktop</launchable>
+  <provides><binary>MediaPlayer</binary></provides>
+  <categories><category>AudioVideo</category><category>Player</category></categories>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="1.0.0" date="2026-12-18"/></releases>
+</component>

@@ -1,0 +1,13 @@
+build/
+build-*/
+cmake-build-*/
+dist/
+AppDir/
+*.AppImage
+*.user
+.idea/
+.vs/
+.vscode/
+CMakeLists.txt.user
+*.zip
+*-setup.exe

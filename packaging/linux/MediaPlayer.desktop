@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=MediaPlayer
+GenericName=Leitor multimédia
+GenericName[en]=Media player
+Comment=Leitor de vídeo e áudio
+Comment[en]=Video and audio player
+Exec=MediaPlayer %U
+Icon=MediaPlayer
+Terminal=false
+Categories=AudioVideo;Audio;Video;Player;
+Keywords=video;audio;music;player;vídeo;música;
+StartupWMClass=MediaPlayer
+MimeType=video/mp4;video/x-matroska;video/webm;video/x-msvideo;video/quicktime;video/mpeg;audio/mpeg;audio/flac;audio/ogg;audio/x-wav;audio/mp4;audio/aac;audio/opus;audio/x-flac;
