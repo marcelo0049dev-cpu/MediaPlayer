@@ -48,7 +48,7 @@ void AudioView::buildUi() {
     header->addWidget(title, 1);
     root->addWidget(m_header);
 
-    // The area above the controls switches between the visualizer and the playlist.
+    // The area above the controls switches between the visualizer and the Playlist.
     m_pages = new QStackedWidget(this);
 
     auto *visual = new QWidget(m_pages);

@@ -9,6 +9,7 @@
 #include "PlaylistWidget.h"
 #include "WaveCircleWidget.h"
 #include "Widgets.h"
+#include <QPushButton>
 
 class QAction;
 class QStackedWidget;
